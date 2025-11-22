@@ -1,12 +1,12 @@
 {
-    "name": "Server Name",
+    "name": "Vince server",
     "saveDirectory": "./savegame",
     "logDirectory": "./logs",
     "ip": "0.0.0.0",
     "gamePort": 15636,
     "queryPort": 15637,
-    "slotCount": 16,
-    "gameSettingsPreset": "Default",
+    "slotCount": 8,
+    "gameSettingsPreset": "Custom",
     "gameSettings": {
         "playerHealthFactor": 1,
         "playerManaFactor": 1,
